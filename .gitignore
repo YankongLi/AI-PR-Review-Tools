@@ -1,0 +1,17 @@
+.env
+config.yaml
+bin/
+dist/
+coverage/
+cache/
+
+# Go
+*.test
+
+# Node
+node_modules/
+
+# Local editor/system files
+.DS_Store
+.idea/
+.vscode/

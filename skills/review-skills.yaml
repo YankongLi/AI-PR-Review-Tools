@@ -1,0 +1,26 @@
+skills:
+  - id: code-review
+    label: 代码审查
+    description: 逻辑、边界、错误处理
+    instruction: Focus on correctness, edge cases, error handling, maintainability, and concrete code review findings.
+    default: true
+  - id: security-review
+    label: 安全审查
+    description: 权限、注入、敏感信息
+    instruction: Focus on authentication, authorization, injection, secret exposure, unsafe data handling, and security regressions.
+    default: true
+  - id: test-suggestion
+    label: 测试建议
+    description: 回归、边界、失败路径
+    instruction: Focus on missing regression, integration, boundary, and failure-path tests.
+    default: true
+  - id: performance-review
+    label: 性能审查
+    description: IO、内存、并发、扩展性
+    instruction: Focus on inefficient algorithms, excessive IO/API calls, memory growth, concurrency pressure, and scalability risks.
+    default: false
+  - id: test
+    label: test
+    description: test
+    instruction: test
+    default: false

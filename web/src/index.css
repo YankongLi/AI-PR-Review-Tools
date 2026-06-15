@@ -1,0 +1,49 @@
+:root {
+  --ink: #14242a;
+  --muted: #65716c;
+  --bg: #efe2c5;
+  --surface: #fffaf0;
+  --sand: #ead5a5;
+  --line: rgba(20, 36, 42, 0.14);
+  --line-strong: rgba(20, 36, 42, 0.28);
+  --accent: #206d7d;
+  --accent-soft: rgba(32, 109, 125, 0.12);
+  --shadow: 0 24px 80px rgba(64, 49, 22, 0.16);
+  --sans: 'Avenir Next', 'Trebuchet MS', sans-serif;
+  --heading: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --mono: 'SFMono-Regular', 'Cascadia Code', 'Liberation Mono', monospace;
+
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 18% 12%, rgba(32, 109, 125, 0.16), transparent 28rem),
+    radial-gradient(circle at 90% 8%, rgba(193, 95, 56, 0.15), transparent 24rem),
+    linear-gradient(135deg, #f7efd9 0%, var(--bg) 52%, #d8e3d4 100%);
+  font: 17px/1.55 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(20, 36, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 36, 42, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, #000, transparent 80%);
+}
+
+button,
+input {
+  font: inherit;
+}

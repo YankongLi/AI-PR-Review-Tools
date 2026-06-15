@@ -1,0 +1,11 @@
+server:
+  port: "8080"
+
+github:
+  token: ""
+  api_base_url: "https://api.github.com"
+
+deepseek:
+  api_key: ""
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-v4-pro"
